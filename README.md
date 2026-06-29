@@ -6,6 +6,7 @@ Homebrew tap for [copycat](https://github.com/the-quantum-nargle/copycat), a sma
 
 ```bash
 brew tap the-quantum-nargle/copycat
+brew trust the-quantum-nargle/copycat
 brew install copycat
 ```
 
