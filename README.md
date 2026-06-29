@@ -1,6 +1,6 @@
 # homebrew-copycat
 
-Homebrew tap for [copycat](https://github.com/the-quantum-nargle/copycat), a CLI tool that copies files and terminal output to the clipboard.
+Homebrew tap for [copycat](https://github.com/the-quantum-nargle/copycat), a small Mac CLI that copies files and terminal output to your clipboard.
 
 ## Install
 
